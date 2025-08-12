@@ -38,7 +38,8 @@ Combined to form a Band-Pass Filter (BPF).
 Step 4: Signal Display
 The processed ECG signal is displayed on a Digital Storage Oscilloscope (DSO) for visualization.
 
-🚀 Future Enhancements
+🚀 Future Enhancements:-
+
 Integration with microcontrollers for real-time digital display.
 
 Implement digital filtering for more precision.
